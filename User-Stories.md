@@ -91,6 +91,25 @@
 
 ### Create songs
 
-* When on the albums page as the owner of the album we can see a button to add a song to the album. 
+* When on the albums page as the owner of the album we can see a button to add a song to the album.
+* This will open a modal with a form to input the songs name, track number, time?, and audio file. 
+* Validation errors will show if any of the info inputted is invalid.
+* Upon succesful creation of the song modal will close and show the song in the album.
+
+### Update songs
+
+* When on the albums page as the owner of the album we can see a button to update a song to the album.
+* This will open a modal with a form to update the song info with the fields filled with current info.  
+* Validation errors will show if any of the info inputted is invalid.
+* Upon succesful update of the song modal will close and show the updated song in the album.
+
+### Delete song
+
+* When on the albums page as the owner of the album we can see a button to delete a song to the album.
+* This will open a modal with a confirmation to delete the song.
+* If the button to not delete is clicked it closes the modal.
+* If the delete button is clicked the song is removed and the song is shown to be removed from the album and all playlists as its removed from database.
+
+## Playlists  
 
 
