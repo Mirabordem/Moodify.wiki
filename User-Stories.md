@@ -2,7 +2,7 @@
 
 ## Homepage
 
-* As an unregistered and unauthorized user when I navigate to the homepage I see a selection of albums and artists with prompts to show all.
+* As an unregistered and unauthorized user when I navigate to the homepage I see a selection of albums with prompts to show all.
 * I will also see two buttons at the top to log in and sign up.
 * A sidebar will also be displayed with options to take me home, create playlists, and a search feature.
 
@@ -13,8 +13,6 @@
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the `/signup` page:
     * I would like to be able to enter my email, username, and preferred password on a clearly laid out form
-    * I would like to be able to check a box indicating that I am an artist and the form should expand so I can enter my artist information: 
-    * artist name, artist images, artist bio.  
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the sign-up form:
@@ -51,6 +49,48 @@
 
 
 ## Albums
-
-* 
+ 
 ***
+
+### Show all albums
+
+* When I click on the show all albums button or albums title on the home page I am redirected to '/albums'. The albums here show the albums image, title, and artist name. Here I see a list of all the albums that I can click to get redirected to the albums details '/albums/:id'.
+
+### Show album details
+
+* When I am on an albums details page I can see the albums cover art, title, artist name, monthly listens, and a list of all the albums tracks. I can also see a play button to start the album from the first song or be able to click on each individual song to listen to. Each song listed in the album has the songs name, the artist name under the title as well as the length of the song. I can also see a like button to see if I have the song liked or can like the song. 
+* When logged out if I try to click on any songs to listen to I am redirected and prompted to log in.
+* If I am the owner of the current album I see buttons to delete the album, update the album, and add songs to the album.
+
+### Create an album
+
+* When logged in the sidebar will feature a create an album button. When clicked it will bring up a modal to create an album. 
+* This form will require the name of the album, the cover art, release date, and name of artist.
+* Validation errors will show if any of the info inputted is invalid.
+* Upon succesful creation of an album you are redirected to '/albums/:id' for the album you just created.
+
+### Update an album
+
+* When I click on the button to update an album it brings up a modal of the info of the album with the fields populated with the current albums info.
+* Validation errors will show if any of the info inputted is invalid.
+* Upon succesful update of an album you are redirected to '/albums/:id' for the album you just updated.
+
+### Delete an album
+
+* When I click on the button to delete an album a modal displays with a confirmation to ensure you want to delete the album.
+* If the button is clicked to not delete the album the modal closes.
+* If the delete an album button is clicked the album is deleted and you are redirected to the home page.
+
+## Songs
+
+### View songs
+
+* Songs can be viewed and played when on an album's or playlist's page.
+* Songs can be played, paused, skipped, and started from beginning. There is also a bar that displays where you can scroll through the songs length. A timer is displayed to show the current time the song has played as well as how much time is left.
+* The songs name, artist name, length of song, and a button to like the song. You can also see a menu to add the song to a playlist. If you are logged in and owner of album or playlist we can delete or update the song in this menu.
+
+### Create songs
+
+* When on the albums page as the owner of the album we can see a button to add a song to the album. 
+
+
