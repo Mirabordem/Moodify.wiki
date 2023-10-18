@@ -112,4 +112,47 @@
 
 ## Playlists  
 
+### Get all playlists
 
+* As a logged in user all of your current playlists will be displayed on the sidebar to the left. 
+* The only info displayed is the name of playlist and playlist image.
+* When clicked you are redirected to 'playlist/:id'
+
+### Get playlist by id
+
+* When I am on an playlists details page I can see the playlists cover art, title, and a list of all the playlists tracks. I can also see a play button to start the playlist from the first song or be able to click on each individual song to listen to. Each song listed in the playlist has the songs name, the artist name under the title as well as the length of the song. I can also see a like button to see if I have the song liked or can like the song.
+* A menu is displayed to delete or update your playlist. On each song you also have the option to remove song from playlist. Like buttons can also be seen to like or unlike song.
+
+### Create playlist
+
+* When I click the create playlist button a modal opens to create a playlist title and add an optional image.
+* Validation errors will show if any of the info inputted is invalid.
+* Upon succesful creation of playlist the playlist will be shown on the left sidebar.
+
+### Delete playlist
+
+* On the details page when pressing the delete playlist button a modal opens to confirm deletion.
+* If the button to not delete is clicked it closes the modal.
+* If the delete button is clicked the playlist is removed from the site and you are redirected to home. 
+
+## Likes
+
+### Get liked songs in side bar
+
+* All liked songs are viewed in the playlist named Liked Songs in the bar on the left.
+* If the playlist is clicked you are redirected to '/liked_songs'
+
+### Get liked songs details
+
+* When I am on the liked songs details page I can see the playlists cover art, title, number of songs, and a list of all the playlists tracks. I can also see a play button to start the playlist from the first song or be able to click on each individual song to listen to. Each song listed in the playlist has the songs name, the artist name under the title as well as the length of the song. I can also see a like button to see if I have the song liked or can like the song.
+
+### Liking a song
+
+* If a song is liked it populates your liked songs playlist with the song.
+* This playlist is created when the first song is liked.
+
+### Unliking a song
+
+* If I unlike a song the song is removed from the playlist.
+* If all songs are unliked on the page a message is shown telling the user that this is where the liked songs will appear.
+* This playlist is deleted when there is no liked songs.
