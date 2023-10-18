@@ -1,2 +1,3 @@
 
-![Screenshot 2023-10-18 at 5 24 18 PM](https://github.com/Mirabordem/Moodify/assets/129535504/67de880e-f07b-4752-bab2-3445ea387def)
+
+![Screenshot 2023-10-18 at 6 16 55 PM](https://github.com/Mirabordem/Moodify/assets/129535504/727bc881-5a74-45fb-8c36-bd401083c15e)
