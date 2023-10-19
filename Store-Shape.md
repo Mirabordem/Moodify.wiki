@@ -1,5 +1,6 @@
 # Option 1:
 
+```js
 store = {
     session: {},
     albums: {
@@ -33,9 +34,11 @@ store = {
         }
     }
 }
+```
 
 # Option 2:
 
+```js
 store = {
     session: {},
     albums: {
@@ -84,3 +87,4 @@ store = {
     }
 
 }
+```
