@@ -27,7 +27,6 @@
     • GET /playlists (playlists main page)
     • GET /playlists/id (single playlist page)
     • POST /playlists (create playlist)
-    • PATCH /playlists/id (update playlist)
     • DELETE /playlists/id (delete playlist)
 
 ## likes:
