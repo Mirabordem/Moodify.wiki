@@ -7,7 +7,7 @@
 * modal - AlbumModal - POST (AlbumFormModal)
 * modal - AlbumEditModal - PATCH (AlbumUpdateModal)
 * modal - AlbumsDeleteModal - DELETE (AlbumDeleteModal)
-* modal - SongsListModal - GET (SongsList) - nested in playlists and albums
+* nested component - SongsListModal - GET (SongsList) - nested in playlists and albums
 * modal - SongModal - POST (SongFormModal)
 * modal - SongsEditModal - PATCH (SongUpdateModal)
 * modal - SongDeleteModal - DELETE (SongDeleteModal)
