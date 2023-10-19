@@ -1,5 +1,5 @@
 
-* /   - LandingPage - GET (AllAlbums (SingleAlbum), Navigation (ProfileButtonModal - username, email, user_playlists, sign_out))
+* /   - LandingPage - GET (AllAlbums (SingleAlbum), Navigation (ProfileButtonModal - username, email, user_playlists, sign_out)), sideBar (home, albums...)
 * /login - SessionModal - GET, POST (LoginFormModal)
 * /signup - SignUpModal - GET, POST (SignupFormModal)
 * /albums - AlbumPage - GET (AllAlbums)
