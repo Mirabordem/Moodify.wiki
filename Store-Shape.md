@@ -25,7 +25,7 @@ store = {
         [playlistId]: {
             id,
             name, 
-            coverImage,
+            coverImageUrl,
             description,
             userId,
             songsOnPlaylist: [songIds]
