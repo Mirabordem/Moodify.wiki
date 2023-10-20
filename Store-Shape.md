@@ -2,7 +2,15 @@
 
 ```js
 store = {
-    session: {},
+    session: {
+         userId: {
+            username,
+            email,
+            usersPlaylists: [playlistIds]
+            usersAlbums: [albumIds]
+            likedSongs: [songIds]
+         }
+    },
     albums: {
         [albumId]: {
             id,
@@ -10,27 +18,29 @@ store = {
             releaseDate,
             coverImage,
             userOwner,
+            album_songs: [songIds]
         }
     },
     playlists: {
         [playlistId]: {
             id,
-            name,
+            name, 
             coverImage,
+            description,
             userId,
-            songIds: [1, 3, 5, 6, 9, 34, 81, 92]
-        }
-    },
-    likes: {
-        songIds: [1, 3, 5, 6, 9, 34, 81, 92]
+            songsOnPlaylist: [songIds]
+        },
     },
     songs : {
         [songId]: {
+            id,
             name,
             albumId,
             trackNumber,
             audioUrl,
             songLength
+            playlists_with_song: [playlistIds] (optional)
+            likers: [userIds] (very optional)
         }
     }
 }
